@@ -1,0 +1,40 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f4f4f9;
+    margin-top: 30px;
+}
+
+h1, h2 {
+    margin: 5px 0;
+}
+
+.chessboard {
+    display: grid;
+    grid-template-columns: repeat(8, 60px);
+    grid-template-rows: repeat(8, 60px);
+    border: 2px solid #333;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    margin-top: 20px;
+}
+
+.square {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.light { background-color: #f0d9b5; }
+.dark { background-color: #b58863; }
+
+/* 選択された駒 */
+.selected { background-color: #fff47a; }
+/* 移動可能なマス（オプションの視覚効果） */
+.valid-move { background-color: #a2e0a2; }
